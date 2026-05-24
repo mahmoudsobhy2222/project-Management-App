@@ -1,0 +1,65 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    background:#f1f5f9;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+.board{
+    background:white;
+    border-radius:15px;
+    padding:20px;
+    min-height:500px;
+    box-shadow:0 5px 20px rgba(0,0,0,0.08);
+}
+
+.board h4{
+    margin-bottom:20px;
+    font-weight:bold;
+}
+
+.task-card{
+    background:#e2e8f0;
+    padding:15px;
+    border-radius:10px;
+    margin-bottom:15px;
+    transition:0.3s;
+}
+
+.task-card:hover{
+    transform:translateY(-5px);
+}
+
+.task-card h5{
+    font-size:20px;
+    margin-bottom:10px;
+}
+
+.task-card p{
+    color:#475569;
+}
+
+.modal-content{
+    border-radius:15px;
+}
+
+.btn{
+    border-radius:10px;
+}
+
+@media(max-width:768px){
+
+    .navbar{
+        flex-direction:column;
+        gap:15px;
+    }
+
+    .navbar .d-flex{
+        width:100%;
+        flex-direction:column;
+    }
+}
